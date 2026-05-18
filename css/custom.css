@@ -1,0 +1,2767 @@
+/* সব টেক্সটের জন্য ফন্ট ওভাররাইড */
+body, h1, h2, h3, h4, h5, h6, p, a, span, li {
+    font-family: 'Hind Siliguri', sans-serif !important;
+}
+
+/* আপনার নির্দিষ্ট হেডারের নামের জন্য (Ponkaj Adhikary) */
+.site-logo h2, 
+.site-logo h2 span {
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-weight: 700 !important;
+}
+font-family: FontAwesome !important;
+/* ১. মেইন আইডি ধরে সিএসএস (এটি অন্য যেকোনো ক্লাসকে ওভাররাইট করবে) */
+#navbarsExample09 ul.navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+.header-top-bar {
+    background-color: #1a1e21;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.top-info-wrapper {
+    display: flex;
+    justify-content: flex-end; /* কন্টেন্ট ডানে রাখার জন্য */
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+}
+
+.info-item {
+    color: #ccc !important;
+    font-size: 13px;
+    text-decoration: none !important;
+    display: flex;
+    align-items: center;
+}
+
+.info-item i {
+    color: #ff5e14; /* অরেঞ্জ আইকন */
+    margin-right: 8px;
+}
+
+.welcome-msg {
+    color: #666;
+    font-size: 12px;
+    padding-right: 20px;
+    border-right: 1px solid #333;
+}
+
+/* মোবাইলের জন্য ঠিক করা */
+@media (max-width: 991px) {
+    .top-info-wrapper {
+        justify-content: center;
+    }
+}
+
+/* টপবার সোশ্যাল আইকন উজ্জ্বল করা */
+.top-socials a {
+    color: #ffffff !important; /* আইকন সরাসরি সাদা দেখাবে */
+    opacity: 1 !important;    /* কোনো আবছা ভাব থাকবে না */
+    font-size: 16px;          /* সাইজ একটু বাড়িয়ে শার্প করা */
+    transition: 0.3s ease;
+    text-shadow: 0 0 5px rgba(0,0,0,0.5); /* হালকা শ্যাডো দিলে আরও ফুটে উঠবে */
+}
+
+/* মাউস নিলে অরেঞ্জ কালার হবে */
+.top-socials a:hover {
+    color: #ff5e14 !important; 
+    transform: scale(1.1); /* হালকা বড় হবে */
+}
+
+/* কন্টাক্ট আইকনগুলো উজ্জ্বল করা */
+.info-item i {
+    color: #ff5e14 !important; /* আইকন কালার সরাসরি উজ্জ্বল অরেঞ্জ */
+    opacity: 1 !important;
+    filter: brightness(1.2); /* উজ্জ্বলতা বাড়ানো */
+}
+
+.info-item span {
+    color: #ffffff !important;
+    opacity: 0.9;
+}
+
+/* সোশ্যাল আইকনগুলোর মধ্যে গ্যাপ তৈরি করা */
+.top-socials {
+    display: flex !important;
+    gap: 15px !important; /* আইকনগুলোর মাঝখানে ১৫ পিক্সেল দূরত্ব তৈরি করবে */
+    align-items: center;
+}
+
+/* যদি আপনি ফ্লেক্স বক্স ব্যবহার না করতে চান তবে এটি ব্যবহার করুন */
+.top-socials a {
+    margin-right: 15px !important; /* প্রতিটি আইকনের ডান পাশে স্পেস দিবে */
+    display: inline-block;
+    color: #ffffff !important; /* আইকন সাদা দেখাবে */
+    transition: 0.3s;
+}
+
+/* কন্টাক্ট ইনফোর আইকনগুলোর দূরত্ব ঠিক করা */
+.contact-links {
+    display: flex !important;
+    gap: 25px !important; /* ফোন এবং ইমেইলের মধ্যে পর্যাপ্ত গ্যাপ */
+}
+
+.info-item {
+    margin-left: 10px;
+}
+
+/* ২. মেনু আইটেম এবং লিংকের আধুনিক ডিজাইন */
+#navbarsExample09 ul.navbar-nav li.menu-item a {
+    position: relative;
+    color: #ffffff !important; /* টেক্সট কালার যেন ওভাররাইট হয় */
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 15px !important;
+    transition: all 0.3s ease-in-out !important;
+    text-transform: capitalize;
+}
+
+/* ৩. আধুনিক স্লাইডিং আন্ডারলাইন এনিমেশন */
+#navbarsExample09 ul.navbar-nav li.menu-item a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 5px;
+    left: 15px;
+    background-color: #ff5e14; /* আপনার থিমের অরেঞ্জ কালার */
+    transition: width 0.3s ease-in-out;
+}
+
+/* ৪. মাউস ধরলে (Hover) এবং একটিভ পেজে থাকলে ডিজাইন */
+#navbarsExample09 ul.navbar-nav li.menu-item a:hover,
+#navbarsExample09 ul.navbar-nav li.current-menu-item a {
+    color: #ff5e14 !important;
+    background: transparent !important;
+}
+
+/* ৫. হোভার করলে আন্ডারলাইন পুরোটা দেখাবে */
+#navbarsExample09 ul.navbar-nav li.menu-item a:hover::after,
+#navbarsExample09 ul.navbar-nav li.current-menu-item a::after {
+    width: calc(100% - 30px);
+}
+
+/* ৬. ফোকাস/পালস ইফেক্ট (আধুনিক লুকের জন্য) */
+#navbarsExample09 ul.navbar-nav li.menu-item a:focus {
+    outline: none;
+    background-color: rgba(255, 94, 20, 0.05) !important; /* হালকা অরেঞ্জ ব্যাকগ্রাউন্ড */
+    border-radius: 4px;
+}
+
+/* নেভিগেশন বার এবং ফুটারে লোগো সাইজ ২০০x৫০ ফিক্সড */
+.navbar-brand img, 
+.custom-logo, 
+.footer .logo img {
+    width: 200px !important;
+    height: 50px !important;
+    display: block !important;
+    object-fit: contain !important; /* ইমেজ যেন চ্যাপ্টা না হয়ে যায় */
+}
+
+/* লোগোর বাইরের কন্টেইনার ঠিক করা */
+.navbar-brand, .custom-logo-link {
+    display: inline-block !important;
+    padding: 0 !important;
+    line-height: 50px !important;
+}
+/* হেডার মেনু টেক্সট কালার */
+#navbarsExample09 ul.navbar-nav li.menu-item a {
+    color: #ffffff !important; /* একদম সাদা */
+}
+
+/* মাউস ধরলে বা একটিভ পেজে থাকলে অরেঞ্জ কালার */
+#navbarsExample09 ul.navbar-nav li.menu-item a:hover,
+#navbarsExample09 ul.navbar-nav li.current-menu-item a {
+    color: #ff5e14 !important;
+}
+/* হেডারের লোগো/নাম সাদা করার জন্য */
+.navbar-brand h3, 
+.navbar-brand a {
+    color: #ffffff !important;
+}
+
+.navbar-brand h3 span {
+    color: #ff5e14 !important; /* Adhikary অংশটি অরেঞ্জ থাকবে */
+}
+.slider .block p {
+  color: #fff;
+  font-size: 31px;
+  font-weight: 800;
+}
+
+.mt-3.content-title p {
+    color: black;
+    line-height: 48px;
+}
+
+/* আইকনের মূল ডিজাইন */
+.my-custom-icon {
+    font-size: 40px;      /* আইকনটি কত বড় হবে */
+    color: #3498db;       /* আপনার পছন্দের রঙ (হেক্স কোড) */
+    margin-bottom: 20px;  /* নিচের দিকে কতটুকু জায়গা ছাড়বে */
+    display: inline-block;
+    transition: all 0.3s ease; /* অ্যানিমেশনের জন্য */
+}
+
+/* মাউস হোভার করলে রঙ পরিবর্তন হবে */
+.my-custom-icon:hover {
+    color: #e74c3c;       /* হোভার করলে লাল রঙ হবে */
+    transform: translateY(-5px); /* একটু উপরে উঠবে */
+}
+
+/* যদি আইকনের চারদিকে বর্ডার বা গোল ব্যাকগ্রাউন্ড চান */
+.icon-box {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    background: #f8f9fa;
+    border-radius: 50%;   /* গোল করার জন্য */
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* কন্টেইনার এবং আইকন স্টাইল */
+.intro-item i.my-custom-icon {
+    display: inline-flex;       /* মাঝখানে রাখার জন্য */
+    align-items: center;        /* ভার্টিকাল এলাইনমেন্ট */
+    justify-content: center;    /* হরিজন্টাল এলাইনমেন্ট */
+    
+    width: 80px !important;     /* বক্সের প্রস্থ */
+    height: 80px !important;    /* বক্সের উচ্চতা */
+    
+    background-color: #f1f1f1 !important; /* বক্সের ব্যাকগ্রাউন্ড কালার */
+    color: #ff5e14 !important;            /* আইকনের নিজের কালার */
+    
+    border-radius: 50% !important;        /* গোল করার জন্য */
+    font-size: 30px !important;           /* আইকনের সাইজ */
+    
+    transition: all 0.4s ease;            /* অ্যানিমেশন */
+    margin-bottom: 20px;
+    border: 2px solid transparent;        /* বর্ডার আগে থেকে সেট রাখা */
+}
+
+/* মাউস হোভার করলে পরিবর্তন */
+.intro-item:hover i.my-custom-icon {
+    background-color: #ff5e14 !important; /* ব্যাকগ্রাউন্ড কমলা হবে */
+    color: #ffffff !important;            /* আইকন সাদা হবে */
+    transform: rotate(360deg);            /* আইকনটি ঘুরবে */
+}
+
+
+
+
+
+/* সার্ভিস সেকশনের মূল ডিজাইন */
+.service.border-top {
+    padding: 100px 0; /* সেকশনের উপরে-নিচে গ্যাপ */
+    background: #fcfcfc; /* হালকা ব্যাকগ্রাউন্ড কালার */
+}
+
+/* টাইটেল ডিজাইন */
+.section-title .h6 {
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #f75757; /* আপনার ইমেজের মতো লালচে রঙ */
+}
+
+.section-title h2 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #1d1d1d;
+}
+
+/* সার্ভিস আইটেম কার্ডের ডিজাইন */
+.service-item {
+    padding: 50px 30px;
+    background: #fff;
+    border-radius: 8px; /* গোল কোণা */
+    transition: all 0.4s ease;
+    text-align: left; /* কন্টেন্ট বাম দিকে এলাইন */
+    margin-bottom: 30px; /* প্রতিটি আইটেমের নিচে গ্যাপ */
+    border: 1px solid #f1f1f1; /* হালকা বর্ডার */
+}
+
+/* আইকনের ডিজাইন */
+.service-item i {
+    font-size: 50px; /* আইকন বড় করার জন্য */
+    color: #0ed2e8; /* আইকনের রঙ */
+    display: inline-block;
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+}
+
+/* টাইটেল ডিজাইন (কার্ডের ভেতরে) */
+.service-item h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1d1d1d;
+}
+
+/* প্যারাগ্রাফ ডিজাইন (কার্ডের ভেতরে) */
+.service-item p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+/* হোভার ইফেক্ট */
+.service-item:hover {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1); /* হালকা শ্যাডো */
+    transform: translateY(-8px); /* একটু উপরে উঠবে */
+}
+
+.service-item:hover i {
+    color: #d43f3f; /* হোভার করলে রঙ একটু গাঢ় হবে */
+}
+
+/* রেসপনসিভ এডজাস্টমেন্ট */
+@media (max-width: 991px) {
+    .section-title h2 {
+        font-size: 32px;
+    }
+}
+/* সাবস্ক্রাইব উইজেট ফিক্স */
+.widget h4, .widget .widget-title {
+    font-size: 20px !important; /* টাইটেল সাইজ ঠিক করার জন্য */
+    line-height: 1.2 !important;
+    margin-bottom: 20px !important;
+}
+
+.widget p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    color: #666;
+}
+
+/* ইনপুট ফিল্ড এবং বাটন পাশাপাশি রাখতে বা ডিজাইন ঠিক করতে */
+.sub-form .form-control {
+    width: 100% !important;
+    display: block;
+}
+
+.sub-form .btn {
+    margin-top: 10px;
+}
+
+/* লোগো কাস্টমাইজেশন */
+.logo img {
+    max-width: 180px; /* লোগোর সাইজ কন্ট্রোল করার জন্য */
+    height: auto;
+    display: block;
+}
+
+/* টেক্সট লোগো স্টাইল (যদি ইমেজ না থাকে) */
+.logo h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.logo h3 span {
+    color: #ff5e14; /* আপনার থিমের সিগনেচার কালার */
+}
+
+/* কন্টাক্ট লিংকের হোভার ইফেক্ট */
+.widget a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.widget a:hover {
+    color: #ff5e14 !important;
+}
+ 
+
+
+/* স্লাইডার মেইন স্টাইল */
+.hero-slider {
+    position: relative;
+    padding: 160px 0;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+/* সাব টাইটেল স্টাইল */
+.sub-title {
+    color: #ff5e14;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* মেইন টাইটেল স্টাইল */
+.main-title {
+    font-size: 65px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.text-orange {
+    color: #ff5e14;
+}
+
+/* বর্ণনা বা সাব টেক্সট */
+.hero-text {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: #e5e5e5;
+    max-width: 600px;
+}
+
+/* আধুনিক বাটন ডিজাইন */
+.custom-btn-main {
+    background: #ff5e14;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+    border: 2px solid #ff5e14;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.custom-btn-main:hover {
+    background: transparent;
+    color: #ff5e14;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 94, 20, 0.3);
+}
+
+/* --- মোবাইল রেসপনসিভনেস --- */
+
+@media (max-width: 991px) {
+    .main-title {
+        font-size: 45px;
+    }
+    .hero-slider {
+        padding: 120px 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-slider {
+        text-align: center;
+        padding: 100px 0;
+    }
+    .main-title {
+        font-size: 32px;
+    }
+    .hero-text {
+        font-size: 16px;
+        margin: 0 auto 30px;
+    }
+    .sub-title {
+        font-size: 14px;
+    }
+}
+
+/* About সেকশন স্টাইল */
+.about-img img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    /* আপনার ইমেজের সাথে সামঞ্জস্যপূর্ণ শ্যাডো */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+}
+
+.about-content-block h2 {
+    color: #1d1d1d;
+    letter-spacing: -1px;
+}
+
+.letter-spacing {
+    letter-spacing: 2px;
+}
+
+.btn-main {
+    background: #ff5e14; /* আপনার থিমের অরেঞ্জ কালার */
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.btn-main:hover {
+    background: #e64d00;
+    transform: translateY(-2px);
+    color: #fff;
+}
+
+/* রেসপনসিভ ফিক্স */
+@media (max-width: 991px) {
+    .about-content-block {
+        text-align: center;
+        padding-left: 0 !important;
+    }
+    .about-content-block h2 {
+        font-size: 32px;
+    }
+}
+
+/* Counter Section Modern Style */
+.counter-wrapper {
+    background: #f8f9fa; /* হালকা গ্রে ব্যাকগ্রাউন্ড */
+}
+
+.modern-counter-item {
+    background: #ffffff;
+    padding: 40px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.modern-counter-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(255, 94, 20, 0.15);
+    border-bottom: 4px solid #ff5e14; /* আপনার থিমের অরেঞ্জ কালার */
+}
+
+.icon-box i {
+    font-size: 40px;
+    color: #ff5e14;
+    background: rgba(255, 94, 20, 0.1);
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.modern-counter-item:hover .icon-box i {
+    background: #ff5e14;
+    color: #fff;
+}
+
+.counter-number {
+    font-size: 36px;
+    color: #222;
+}
+
+.plus-sign {
+    color: #ff5e14;
+    margin-left: 5px;
+}
+
+.counter-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 1px;
+}
+
+/* রেসপনসিভ ফিক্স */
+@media (max-width: 767px) {
+    .modern-counter-item {
+        padding: 30px 15px;
+    }
+    .counter-number {
+        font-size: 28px;
+    }
+}
+/* Modern Service Card Styling */
+.modern-service-card {
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.modern-service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background: #ff5e14; /* আপনার ব্র্যান্ড কালার */
+    z-index: -1;
+    transition: all 0.4s ease;
+}
+
+.modern-service-card:hover::before {
+    height: 100%;
+}
+
+.modern-service-card:hover h4, 
+.modern-service-card:hover p, 
+.modern-service-card:hover i {
+    color: #ffffff !important;
+}
+
+.modern-service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(255, 94, 20, 0.2) !important;
+}
+
+.service-icon-wrap i {
+    transition: 0.3s;
+}
+
+.letter-spacing-1 {
+    letter-spacing: 1.5px;
+}
+
+/* রেসপনসিভ অ্যাডজাস্টমেন্ট */
+@media (max-width: 768px) {
+    .modern-service-card {
+        padding: 30px 20px;
+    }
+    .content-title {
+        font-size: 28px;
+    }
+}
+
+* CTA Modern Styles */
+.py-100 {
+    padding: 100px 0;
+}
+
+.modern-cta-section {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.cta-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* ইমেজের ওপর হালকা কালো আবরণ */
+    z-index: 1;
+}
+
+.cta-card {
+    border-radius: 15px !important;
+    transition: transform 0.3s ease;
+    margin: 20px;
+    text-align: center;
+}
+
+.cta-card:hover {
+    transform: translateY(-5px);
+}
+
+.letter-spacing-2 {
+    letter-spacing: 2px;
+}
+
+.font-size-18 {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* আইকন বক্স স্টাইল */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background: #ff5e14; /* আপনার ব্র্যান্ড কালার */
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 24px;
+    box-shadow: 0 10px 20px rgba(255, 94, 20, 0.3);
+}
+
+/* রেসপনসিভ ফিক্স */
+@media (max-width: 767px) {
+    .py-100 {
+        padding: 60px 0;
+    }
+    .cta-card {
+        padding: 30px 20px !important;
+        text-align: center;
+    }
+    .cta-contact-box {
+        flex-direction: column;
+    }
+    .icon-circle {
+        margin-right: 0 !important;
+        margin-bottom: 15px;
+    }
+    .cta-card h2 {
+        font-size: 28px;
+    }
+}
+
+/* Section Spacing */
+.latest-blog-section {
+    position: relative;
+    border-radius: 20px; /* অপশনাল: সেকশনটি রাউন্ড করার জন্য */
+}
+
+/* Badge and Title */
+.custom-badge {
+    background: #ff5e14;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.title-line {
+    width: 70px;
+    height: 3px;
+    background: #ff5e14;
+    margin-top: 20px;
+}
+
+/* Modern Card Styling */
+.blog-card-modern {
+    background: rgba(255, 255, 255, 0.05); /* Glassmorphism */
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.blog-card-modern:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4) !important;
+}
+
+.blog-img-wrapper {
+    position: relative;
+}
+
+.blog-img-wrapper img {
+    transition: transform 0.5s ease;
+}
+
+.blog-card-modern:hover .blog-img-wrapper img {
+    transform: scale(1.1);
+}
+
+.date-tag {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: #ff5e14;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* Typography & Links */
+.blog-meta a {
+    color: #ff5e14;
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.blog-title-link {
+    font-size: 20px;
+    line-height: 1.5;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.blog-card-modern:hover .blog-title-link {
+    color: #ff5e14 !important;
+}
+
+.admin-meta {
+    color: #bbb;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.modern-btn-small {
+    color: #fff;
+    border: 1px solid #ff5e14;
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.modern-btn-small:hover {
+    background: #ff5e14;
+    color: #fff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .latest-blog-section {
+        margin: 20px 10px;
+        padding: 50px 0;
+    }
+}
+
+/* Section Spacing - গ্যাপ কমানো হয়েছে */
+.latest-blog-section {
+    padding: 40px 0 !important; /* সেকশনের ভেতরের গ্যাপ */
+    margin: 20px 0 !important;  /* উপরের ও নিচের সেকশন থেকে দূরত্ব */
+}
+
+/* টাইটেল সেকশন গ্যাপ */
+.section-title h2 {
+    margin-bottom: 10px;
+}
+
+/* কম্প্যাক্ট কার্ড ডিজাইন */
+.compact-blog-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.img-wrapper img {
+    height: 200px; /* ইমেজের উচ্চতা নির্দিষ্ট করা হয়েছে গ্যাপ কমাতে */
+    width: 100%;
+    object-fit: cover;
+}
+
+.text-orange {
+    color: #ff5e14;
+}
+
+.mini-btn {
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    border-bottom: 1px solid #ff5e14;
+    padding-bottom: 2px;
+}
+
+.mini-btn:hover {
+    color: #ff5e14;
+    text-decoration: none;
+}
+
+/* মোবাইল ডিভাইসের জন্য */
+@media (max-width: 768px) {
+    .latest-blog-section {
+        padding: 30px 0 !important;
+        margin: 10px 0 !important;
+    }
+}
+
+* Google Font Import (যদি থিমে না থাকে) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+.latest-blog-section {
+    font-family: 'Inter', sans-serif; /* আধুনিক ফন্ট */
+    padding: 20px 0 !important; /* গ্যাপ আরও কমানো হয়েছে */
+    margin: 10px 0 !important;
+}
+
+/* সাব-টাইটেল (চিকন স্টাইল) */
+.thin-font {
+    font-weight: 300; /* চিকন দেখাবে */
+    letter-spacing: 1.5px;
+    font-size: 13px;
+}
+/* Footer CTA Custom Styles */
+.footer-cta-section {
+    padding-bottom: 50px; /* নিচের সেকশন থেকে গ্যাপ */
+    margin-top: 40px;
+    z-index: 5;
+}
+
+.cta-modern-box {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06); /* খুব হালকা সুন্দর শ্যাডো */
+    border: 1px solid rgba(0,0,0,0.03);
+    transition: all 0.4s ease;
+}
+
+.cta-modern-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* চিকন ও আধুনিক ফন্ট স্টাইল */
+.cta-subtitle {
+    color: #ff5e14; /* আপনার ব্র্যান্ড অরেঞ্জ কালার */
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    display: block;
+}
+
+.cta-title {
+    color: #222;
+    font-size: 30px;
+    font-weight: 300; /* চিকন ফন্ট */
+    line-height: 1.3;
+}
+
+/* আধুনিক বাটন ডিজাইন */
+.modern-cta-btn {
+    background: #ff5e14;
+    color: #fff !important;
+    padding: 15px 35px;
+    border-radius: 50px;
+    display: inline-block;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 15px rgba(255, 94, 20, 0.2);
+}
+
+.modern-cta-btn:hover {
+    background: #222; /* হোভারে কালার পরিবর্তন */
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* চিকন ফন্ট (Inter/Poppins না থাকলে এটি কাজ করবে) */
+.thin-font {
+    font-family: 'Inter',  sans-serif;
+}
+
+/* রেসপনসিভ অ্যাডজাস্টমেন্ট */
+@media (max-width: 991px) {
+    .cta-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    .cta-modern-box {
+        margin: 0 15px;
+        text-align: center;
+    }
+}
+
+/* Footer Modern Design */
+.footer-modern {
+    background: #111111; /* ডিপ ডার্ক ব্যাকগ্রাউন্ড */
+    color: #ffffff;
+}
+
+.thin-font {
+    font-weight: 300 !important;
+    letter-spacing: 0.5px;
+}
+
+.widget-title {
+    font-size: 18px;
+    color: #ffffff;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.widget-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 30px;
+    height: 2px;
+    background: #ff5e14; /* আপনার ব্র্যান্ড কালার */
+}
+
+/* Footer Links */
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links li a {
+    color: #999;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.footer-links li a:hover {
+    color: #ff5e14;
+    padding-left: 5px;
+}
+
+/* Logo and Contact Info */
+.modern-logo-text {
+    color: #fff;
+    font-weight: 400;
+}
+
+.modern-logo-text span {
+    color: #ff5e14;
+}
+
+.footer-email, .footer-phone {
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-email:hover, .footer-phone:hover {
+    color: #ff5e14;
+}
+
+/* Social Links */
+.social-links a {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    color: #fff;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #ff5e14;
+    transform: translateY(-5px);
+}
+
+.footer-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+    .contact-widget {
+        text-align: center;
+        margin-top: 30px;
+    }
+}
+/* Subscribe Us বা Footer Title কালার ফিক্স */
+.footer-modern .widget-title, 
+.footer-modern h4, 
+.footer-modern h5, 
+.footer-modern h6 {
+    color: #ffffff !important; /* টেক্সট সাদা করার জন্য */
+    font-weight: 300 !important; /* চিকন ফন্ট */
+    text-transform: capitalize;
+}
+
+/* যদি এটি সাইডবার উইজেট থেকে আসে তবে নিচের কোডটি কাজ করবে */
+.footer-modern .widget h4, 
+.footer-modern .widget h2 {
+    color: #ffffff !important;
+}
+
+/* ইনপুট ফিল্ড বা সাবস্ক্রাইব বাটনের টেক্সট যদি দেখা না যায় */
+.footer-modern input[type="email"], 
+.footer-modern input[type="text"] {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ffffff !important;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* সাবস্ক্রাইব টেক্সট যদি লিঙ্কের ভেতর থাকে */
+.footer-links li a, 
+.footer-modern p {
+    color: rgba(255, 255, 255, 0.7) !important; /* হালকা সাদা */
+}
+
+/* ফুটার সোশ্যাল আইকন স্টাইল */
+.modern-social-links a {
+    display: inline-block;
+    width: 38px;
+    height: 38px;
+    line-height: 38px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff !important;
+    text-align: center;
+    border-radius: 50%;
+    margin-left: 10px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modern-social-links a:hover {
+    background: #ff5e14; /* আপনার অরেঞ্জ কালার */
+    border-color: #ff5e14;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 94, 20, 0.3);
+}
+
+/* মোবাইল রেসপনসিভ অ্যাডজাস্টমেন্ট */
+@media (max-width: 767px) {
+    .modern-social-links a {
+        margin: 0 5px;
+    }
+}
+
+.modern-social-links {
+    display: flex !important;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.modern-social-links a {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: #fff !important;
+    text-decoration: none;
+}
+
+/* ফন্ট ফ্যামিলি ফোর্স করা (অফলাইনের জন্য জরুরি) */
+.fab, .far, .fas {
+    font-family: "Font Awesome 5 Brands", "Font Awesome 5 Free" !important;
+}
+
+
+
+
+
+
+/* মডার্ন সেকশন ডিজাইন */
+.about-2-modern {
+    padding: 120px 0 !important;
+    background: #ffffff !important;
+    overflow: hidden;
+}
+
+/* টাইপোগ্রাফি ওভাররাইট */
+.modern-title {
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-weight: 800 !important;
+    font-size: 46px !important;
+    line-height: 1.2 !important;
+    color: #1a1a1a !important;
+    letter-spacing: -0.5px;
+}
+
+.modern-subtitle {
+    font-family: 'Hind Siliguri', sans-serif !important;
+    color: #ff5e14 !important; /* আপনার ব্র্যান্ড কালার */
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+
+.subtitle-line {
+    width: 50px;
+    height: 3px;
+    background: #ff5e14;
+    display: inline-block;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.modern-text {
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-size: 18px !important;
+    color: #555 !important;
+    line-height: 1.8 !important;
+}
+
+/* ইমেজ স্ট্যাক ও কার্ড ডিজাইন */
+.about-image-stack {
+    position: relative;
+    z-index: 1;
+}
+
+.main-image-wrapper {
+    position: relative;
+    border-radius: 30px;
+    overflow: visible;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1) !important;
+}
+
+.main-img {
+    border-radius: 30px;
+    transition: transform 0.5s ease !important;
+}
+
+.main-image-wrapper:hover .main-img {
+    transform: scale(1.02);
+}
+
+/* Glassmorphism Card */
+.glass-experience-card {
+    position: absolute;
+    bottom: 30px;
+    left: -40px;
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(15px) !important;
+    padding: 25px 35px !important;
+    border-radius: 20px !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+    animation: float 4s ease-in-out infinite;
+}
+
+.exp-number {
+    display: block;
+    font-size: 38px;
+    font-weight: 900;
+    color: #ff5e14;
+    line-height: 1;
+}
+
+.exp-label {
+    font-family: 'Hind Siliguri', sans-serif;
+    color: #333;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* আধুনিক বাটন */
+.btn-modern-primary {
+    background: linear-gradient(135deg, #ff5e14 0%, #fb432e 100%) !important;
+    color: #fff !important;
+    padding: 18px 40px !important;
+    border-radius: 50px !important;
+    font-weight: 700 !important;
+    font-family: 'Hind Siliguri', sans-serif !important;
+    box-shadow: 0 10px 25px rgba(255, 94, 20, 0.3) !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-modern-primary:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 15px 35px rgba(255, 94, 20, 0.5) !important;
+}
+
+/* ভাসমান অ্যানিমেশন */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* মোবাইল রেসপন্সিভ */
+@media (max-width: 991px) {
+    .modern-title { font-size: 32px !important; }
+    .glass-experience-card { 
+        position: relative; 
+        left: 0; 
+        bottom: 0; 
+        margin-top: 20px; 
+        display: inline-block;
+    }
+}
+
+
+
+/* ১. সেকশন প্যাডিং এবং ব্যাকগ্রাউন্ড */
+.about-info-modern {
+    padding: 100px 0 !important;
+    background: #f9fbff !important;
+}
+
+/* ২. মডার্ন কার্ড ডিজাইন */
+.modern-info-card {
+    background: #ffffff !important;
+    padding: 50px 40px !important;
+    border-radius: 20px !important;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.05) !important;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out !important;
+    z-index: 1;
+    height: 100%;
+}
+
+/* কার্ডের ওপর মাউস রাখলে (Hover) */
+.modern-info-card:hover {
+    transform: translateY(-12px) !important;
+    box-shadow: 0 25px 60px rgba(255, 94, 20, 0.1) !important;
+}
+
+/* ৩. আইকন এবং নাম্বারিং স্টাইল */
+.card-icon-wrap {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.card-icon-wrap i {
+    font-size: 50px !important;
+    color: #ff5e14 !important; /* আপনার সিগনেচার অরেঞ্জ কালার */
+}
+
+.card-number {
+    position: absolute;
+    top: -10px;
+    right: 0;
+    font-size: 60px;
+    font-weight: 900;
+    color: rgba(255, 94, 20, 0.05); /* হালকা ব্যাকগ্রাউন্ড নাম্বার */
+    line-height: 1;
+}
+
+/* ৪. টাইটেল এবং কন্টেন্ট ওভাররাইড */
+.card-title {
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 24px !important;
+    margin-bottom: 20px !important;
+    color: #222 !important;
+}
+
+.card-description {
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-size: 16px !important;
+    color: #666 !important;
+    line-height: 1.7 !important;
+}
+
+/* ৫. হাইলাইটেড (Active) কার্ড স্টাইল */
+.modern-info-card.active {
+    border-bottom: 4px solid #ff5e14 !important;
+}
+
+/* ৬. ডেকোরেটিভ শেপ (Decoration) */
+.card-hover-shape {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 94, 20, 0.03);
+    border-radius: 50%;
+    z-index: -1;
+    transition: 0.4s ease;
+}
+
+.modern-info-card:hover .card-hover-shape {
+    transform: scale(2);
+    background: rgba(255, 94, 20, 0.05);
+}
+
+
+
+/* ১. সেকশন ব্যাকগ্রাউন্ড ওভাররাইড */
+.counter-modern {
+    padding: 80px 0 !important;
+    background: linear-gradient(rgba(30, 30, 30, 0.9), rgba(30, 30, 30, 0.9)), 
+                url('images/background/counter-bg.jpg') fixed no-repeat center center !important;
+    background-size: cover !important;
+}
+
+/* ২. কাউন্টার আইটেম ডিজাইন */
+.counter-item-modern {
+    text-align: center;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.counter-icon {
+    margin-bottom: 20px;
+}
+
+.counter-icon i {
+    font-size: 45px !important;
+    color: #ff5e14 !important; /* আপনার সিগনেচার কালার */
+    display: inline-block;
+    transition: transform 0.4s ease;
+}
+
+.counter-item-modern:hover .counter-icon i {
+    transform: rotateY(180deg); /* আইকন ঘোরার অ্যানিমেশন */
+}
+
+/* ৩. টেক্সট এবং নম্বর স্টাইল */
+.counter-content .number {
+    font-size: 40px !important;
+    color: #ffffff !important;
+    margin-bottom: 5px !important;
+    font-weight: 800 !important;
+}
+
+.counter-content .label {
+    font-family: 'Hind Siliguri', sans-serif !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 16px !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ৪. ডিভাইডার বা সেপারেটর (ঐচ্ছিক) */
+@media (min-width: 992px) {
+    .counter-item-modern {
+        border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .col-lg-3:last-child .counter-item-modern {
+        border-right: none;
+    }
+}
+
+/* কাউন্টার সেকশনে ব্যাকগ্রাউন্ড ইমেজ */
+.counter-modern {
+    position: relative !important;
+    padding: 120px 0 !important;
+    background-image: url('images/background/counter-bg.jpg') !important; /* আপনার ইমেজের পাথ নিশ্চিত করুন */
+    background-attachment: fixed !important; /* প্যারালাক্স ইফেক্টের জন্য */
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* ইমেজের ওপর ডার্ক ওভারলে (লেখা স্পষ্ট করার জন্য) */
+.counter-modern::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: rgba(0, 0, 0, 0.8) !important; /* কালোর শেড */
+    z-index: 1 !important;
+}
+
+.counter-modern .container {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* মিশন ও ভিশন সেকশনে হালকা ব্যাকগ্রাউন্ড প্যাটার্ন */
+.about-info-modern {
+    background-image: url('images/background/pattern-bg.png') !important; /* হালকা কোনো প্যাটার্ন ইমেজ */
+    background-repeat: repeat !important;
+    background-color: #f9fbff !important;
+}
+
+.counter-modern {
+    position: relative !important;
+    z-index: 1;
+}
+
+.overlay-dark {
+    position: absolute !important;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(199, 138, 138, 0.7) !important; /* ইমেজ অন্ধকার করার জন্য */
+    z-index: -1;
+}
+
+.counter-icon i {
+    color: #ff5e14 !important; /* আপনার ব্র্যান্ড অরেঞ্জ কালার */
+    font-size: 40px;
+}
+
+/* কাউন্টার সেকশন এবং ফুটারের মাঝে স্পেস তৈরি */
+.counter-modern {
+    padding-top: 100px !important;    /* উপরে স্পেস */
+    padding-bottom: 100px !important; /* নিচে স্পেস */
+    margin-bottom: 0px !important;
+}
+
+/* ফুটার সেকশনের উপরের প্যাডিং নিশ্চিত করা */
+footer, .footer {
+    padding-top: 80px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.05); /* হালকা একটি বর্ডার যা লুক উন্নত করবে */
+}
+
+/* মোবাইল ডিভাইসের জন্য প্যাডিং অ্যাডজাস্টমেন্ট */
+@media (max-width: 768px) {
+    .counter-modern {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+}
+
+
+
+
+
+/* কাউন্টার সেকশন প্যাডিং */
+section.counter-modern {
+   
+    padding-bottom: 50px !important; /* নিচে বড় গ্যাপের জন্য */
+    margin-bottom: 5px !important;
+    display: block !important;
+    overflow: hidden !important;
+}
+
+/* ফুটারের ওপরের প্যাডিং */
+.footer, footer {
+    padding-top: 20px !important;
+    margin-top: 2px !important;
+    border-top: 2px solid rgba(255, 94, 20, 0.1) !important;
+}
+
+
+
+/* ১. মেইন সেকশন কন্টেইনার */
+.page-title-modern {
+    position: relative !important;
+    padding: 160px 0 120px !important; /* টপ প্যাডিং বাড়ানো হয়েছে গর্জিয়াস লুকের জন্য */
+    z-index: 1;
+}
+
+/* ২. প্রিমিয়াম ওভারলে */
+.header-overlay {
+    position: absolute !important;
+    top: 0; left: 0; width: 100%; height: 100%;
+    /* ছবির ডিটেইলস বজায় রেখে টেক্সট স্পষ্ট করার জন্য গ্রেডিয়েন্ট */
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(26, 26, 26, 0.9) 100%) !important;
+    z-index: 2;
+}
+
+/* ৩. টাইপোগ্রাফি (Hind Siliguri ফন্ট ব্যবহার করা হয়েছে) */
+.subtitle-text {
+    color: #ff5e14 !important; /* আপনার সিগনেচার অরেঞ্জ */
+    font-family: 'Hind Siliguri', sans-serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.main-title {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 65px !important; /* হাই-এন্ড লুকের জন্য বড় ফন্ট */
+    font-weight: 900 !important;
+    color: #ffffff !important;
+    text-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* ৪. আধুনিক ব্রেডক্রাম্ব ডিজাইন */
+.breadcrumb-custom {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px); /* গ্লাস-মরফিজম ইফেক্ট */
+    display: inline-flex;
+    padding: 10px 25px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.breadcrumb-custom a {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.breadcrumb-custom a:hover {
+    color: #ff5e14 !important;
+}
+
+.breadcrumb-custom .separator {
+    color: rgba(255, 255, 255, 0.3);
+    margin: 0 10px;
+}
+
+.breadcrumb-custom .active {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* ৫. ডেকোরেটিভ শেপস */
+.title-shape-1 {
+    position: absolute;
+    top: 10%; left: 5%;
+    width: 100px; height: 100px;
+    background: radial-gradient(circle, rgba(255, 94, 20, 0.2) 0%, transparent 70%);
+    z-index: 3;
+}
+
+/* রেসপন্সিভ এডজাস্টমেন্ট */
+@media (max-width: 768px) {
+    .main-title { font-size: 40px !important; }
+    .page-title-modern { padding: 120px 0 80px !important; }
+}
+
+/* ১. সেকশন টাইটেল ডিজাইন */
+.section-title-modern .subtitle {
+    color: #ff5e14 !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    font-family: 'Hind Siliguri', sans-serif;
+}
+
+.section-title-modern .title {
+    font-size: 38px;
+    font-weight: 800;
+    color: #1a1a1a;
+    font-family: 'Hind Siliguri', sans-serif;
+}
+
+.title-line {
+    width: 60px;
+    height: 4px;
+    background: #ff5e14;
+    border-radius: 2px;
+    margin-top: 15px;
+}
+
+/* ২. আধুনিক সার্ভিস কার্ড ডিজাইন */
+.service-card-modern {
+    background: #fff !important;
+    padding: 45px 35px !important;
+    border-radius: 20px !important;
+    border: 1px solid #f1f1f1 !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03) !important;
+    transition: all 0.4s ease-in-out !important;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    height: 100%;
+}
+
+.service-card-modern::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 0%;
+    background: #1a1a1a; /* ডার্ক হোভার ইফেক্ট */
+    z-index: -1;
+    transition: 0.4s;
+}
+
+/* হোভার ইফেক্ট */
+.service-card-modern:hover {
+    transform: translateY(-10px) !important;
+    border-color: #ff5e14 !important;
+    box-shadow: 0 20px 45px rgba(255, 94, 20, 0.1) !important;
+}
+
+.service-card-modern:hover h4, 
+.service-card-modern:hover p {
+    color: #ffffff !important;
+}
+
+.service-card-modern:hover::before {
+    height: 100%;
+}
+
+/* আইকন বক্স স্টাইল */
+.icon-box {
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 94, 20, 0.1);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    transition: 0.4s;
+}
+
+.icon-box i {
+    font-size: 32px;
+    color: #ff5e14;
+}
+
+.service-card-modern:hover .icon-box {
+    background: #ff5e14;
+}
+
+.service-card-modern:hover .icon-box i {
+    color: #fff;
+}
+
+/* কার্ড টাইটেল ও প্যারাগ্রাফ */
+.service-card-modern h4 {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.service-card-modern p {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 16px;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.read-more {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-weight: 700;
+    color: #ff5e14;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.read-more i {
+    font-size: 10px;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.service-card-modern:hover .read-more {
+    color: #ff5e14;
+}
+
+/* ৩. রেসপন্সিভ এডজাস্টমেন্ট */
+@media (max-width: 991px) {
+    .section-title-modern .title { font-size: 30px; }
+    .service-card-modern { padding: 35px 25px !important; }
+}
+
+
+/* CTA Background Section */
+.cta-modern-bg {
+    position: relative !important;
+    padding: 120px 0 !important;
+    overflow: hidden;
+    /* প্যারালাক্স ইফেক্টের জন্য ফিক্সড ব্যাকগ্রাউন্ড */
+}
+
+/* গর্জিয়াস ডার্ক ওভারলে */
+.cta-overlay {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* ছবির ওপর হালকা অরেঞ্জ আভা সহ কালো ওভারলে */
+    background: linear-gradient(45deg, rgba(0,0,0,0.9) 0%, rgba(26,26,26,0.7) 100%) !important;
+    z-index: 1;
+}
+
+/* টেক্সট এবং বাটন স্টাইল */
+.cta-subtitle {
+    color: #ff5e14 !important; /* আপনার ব্র্যান্ডের সিগনেচার অরেঞ্জ */
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cta-title {
+    color: #ffffff !important;
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-weight: 800 !important;
+    font-size: 40px !important;
+}
+
+.cta-text {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-family: 'Hind Siliguri', sans-serif !important;
+    font-size: 18px;
+}
+
+.btn-cta-premium {
+    background: #ff5e14 !important;
+    color: #fff !important;
+    padding: 18px 40px !important;
+    border-radius: 50px !important;
+    font-weight: 700 !important;
+    transition: 0.4s ease-in-out !important;
+    box-shadow: 0 10px 25px rgba(255, 94, 20, 0.3) !important;
+}
+
+.btn-cta-premium:hover {
+    transform: scale(1.08) !important;
+    background: #fb432e !important;
+    box-shadow: 0 15px 35px rgba(255, 94, 20, 0.5) !important;
+}
+
+/* CTA বা সার্ভিস সেকশনের টেক্সট কালার ঠিক করার জন্য */
+.service-card-modern h4, 
+.service-card-modern p {
+    color: #333 !important; /* ডার্ক গ্রে কালার যা সাদা ব্যাকগ্রাউন্ডে দেখা যাবে */
+}
+
+.service-card-modern .entry-content p {
+    color: #555 !important;
+}
+
+/* আপনার স্ক্রিনশটের বড় টেক্সটটির জন্য */
+h2, h3, .display-4 {
+    color: #000000 !important; /* হেডিং এর কালার কালো করার জন্য */
+}
+
+/* কন্টেন্ট বক্সের ব্যাকগ্রাউন্ড নিশ্চিত করা */
+.cta-modern-box {
+    background: #ffffff !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* হালকা শ্যাডো */
+    border-radius: 10px;
+}
+
+/* সাব-টাইটেল কালার (অরেঞ্জ) */
+.cta-subtitle {
+    color: #ff5e14 !important; /* আপনার ব্র্যান্ড কালার */
+    font-weight: 600;
+    letter-spacing: 1px;
+    display: block;
+}
+
+/* মেইন টেক্সট কালার (ডার্ক) */
+.cta-title {
+    color: #222222 !important;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* বাটনের স্টাইল ঠিক করা */
+.modern-cta-btn {
+    background-color: #ff5e14;
+    color: #ffffff !important;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.modern-cta-btn:hover {
+    background-color: #333;
+    color: #fff !important;
+}
+
+/* পুরো সেকশনের ব্যাকগ্রাউন্ড ইমেজ এবং ওভারলে */
+.footer-cta-section {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* ইমেজের ওপর একটি ডার্ক লেয়ার যোগ করা যাতে টেক্সট ফুটে ওঠে */
+.footer-cta-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* কালো রঙের হালকা একটা পর্দা */
+    z-index: -1;
+}
+
+/* টেক্সট কালার সাদা করা */
+.cta-title {
+    color: #ffffff !important;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3); /* টেক্সটকে আরও স্পষ্ট করতে হালকা শ্যাডো */
+}
+
+.cta-subtitle {
+    color: #ff5e14 !important; /* অরেঞ্জ কালারটি বজায় রাখা */
+    font-weight: bold;
+}
+
+/* নিচের ছোট টেক্সটটির জন্য */
+.footer-cta-section p, .footer-cta-section span {
+    color: #f1f1f1 !important;
+}
+
+/* পোর্টফোলিও কাস্টম স্টাইল */
+.text-orange { color: #ff5e14; }
+.letter-spacing { letter-spacing: 2px; }
+
+.portfolio-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px; /* আধুনিক কার্ভি লুক */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+}
+
+.portfolio-img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-img-wrapper img {
+    transition: transform 0.6s ease;
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.2) 100%);
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+    opacity: 0; /* শুরুতে লুকানো থাকবে */
+    transition: all 0.4s ease;
+}
+
+/* হোভার ইফেক্ট */
+.portfolio-card:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.portfolio-card:hover .portfolio-img-wrapper img {
+    transform: scale(1.1);
+}
+
+.icon-zoom {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -100%); /* নিচ থেকে উপরে আসবে */
+    width: 50px;
+    height: 50px;
+    background: #ff5e14;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.4s ease;
+    opacity: 0;
+}
+
+.portfolio-card:hover .icon-zoom {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+.project-info h3 {
+    font-weight: 600;
+}
+
+/* রেসপন্সিভ এডজাস্টমেন্ট */
+@media (max-width: 768px) {
+    .portfolio-overlay {
+        opacity: 1; /* মোবাইলে সবসময় ইনফো দেখাবে */
+        background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+    }
+}
+
+
+/* মেইন হেডার সেকশন */
+.modern-page-header {
+    padding: 150px 0 120px;
+    background-color: #111; /* ইমেজ লোড হওয়ার আগের ব্যাকগ্রাউন্ড */
+}
+
+/* ডায়নামিক ব্যাকগ্রাউন্ড ওভারলে */
+.header-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* প্যারাল্যাক্স ইফেক্ট */
+    opacity: 0.6; /* ইমেজের ব্রাইটনেস কমানোর জন্য */
+    z-index: 1;
+}
+
+/* ডার্ক গ্রেডিয়েন্ট লেয়ার (যাতে টেক্সট ফুটে ওঠে) */
+.modern-page-header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, rgba(17,17,17,0.9) 100%);
+    z-index: 2;
+}
+
+.header-content-box {
+    position: relative;
+    z-index: 3; /* টেক্সটকে সবার উপরে রাখার জন্য */
+}
+
+/* সাবটাইটেল ব্যাজ */
+.subtitle-badge {
+    background: rgba(255, 94, 20, 0.15); /* অরেঞ্জ গ্লাস ইফেক্ট */
+    color: #ff5e14;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+    border: 1px solid rgba(255, 94, 20, 0.3);
+}
+
+/* ব্রেডক্রাম্ব স্টাইল */
+.breadcrumb-custom {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px); /* গ্লাস ইফেক্ট */
+    display: inline-flex;
+    padding: 10px 25px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.breadcrumb-item a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.breadcrumb-item a:hover {
+    color: #ff5e14;
+}
+
+.breadcrumb-separator {
+    color: rgba(255, 255, 255, 0.4);
+    margin: 0 15px;
+    font-size: 12px;
+}
+
+.breadcrumb-item.active {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* রেসপনসিভ এডজাস্টমেন্ট */
+@media (max-width: 768px) {
+    .modern-page-header {
+        padding: 100px 0 80px;
+    }
+    .modern-page-header h1 {
+        font-size: 40px;
+    }
+    .breadcrumb-custom {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+}
+
+/* মেইন সেকশন ডিজাইন */
+.footer-cta-section {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 0;
+    margin-bottom: -70px; /* কার্ডটিকে নিচের সেকশনের ওপর হাফ-ফ্লোটিং করতে */
+    z-index: 10;
+}
+
+/* ব্যাকগ্রাউন্ডের ওপর হালকা ডার্ক লেয়ার */
+.footer-cta-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* ইমেজের ওপর ছায়া */
+    z-index: 1;
+}
+
+/* সাদা বক্স বা কার্ড ডিজাইন */
+.cta-modern-box {
+    background: #ffffff !important;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2); /* প্রিমিয়াম শ্যাডো */
+    border: none;
+}
+
+/* আধুনিক বাটন স্টাইল */
+.modern-cta-btn {
+    background: #ff5e14;
+    color: #fff !important;
+    padding: 15px 35px;
+    border-radius: 50px;
+    display: inline-block;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    text-decoration: none !important;
+}
+
+.modern-cta-btn:hover {
+    background: #e65100;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 94, 20, 0.4);
+}
+
+/* রেসপন্সিভ ফিক্স */
+@media (max-width: 768px) {
+    .footer-cta-section {
+        padding: 60px 0;
+        margin-bottom: 0; /* মোবাইলে ফ্লোটিং অফ করে দেওয়া ভালো */
+    }
+    .cta-title {
+        font-size: 24px;
+    }
+}
+/* ১. ফুটার সেকশনকে জায়গা করে দেওয়া */
+footer {
+    padding-top: 100px !important; /* কার্ডের জন্য ওপরের দিকে জায়গা রাখা */
+    background: #111111 !important;
+}
+
+/* ২. কার্ডটি যেন ফুটারের ওপরে সুন্দরভাবে ভাসে (Z-index ফিক্স) */
+.footer-cta-section {
+    position: relative;
+    z-index: 99;
+    margin-bottom: -80px; /* কার্ডটিকে ফুটারের সামান্য ওপরে তুলে রাখা */
+}
+
+.cta-modern-box {
+    background: #ffffff !important; 
+    border-radius: 15px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2); /* প্রিমিয়াম ড্রপ শ্যাডো */
+    border: none !important;
+    padding: 50px !important;
+}
+
+/* ৩. কার্ডের ভেতরের টেক্সট দৃশ্যমান করা */
+.cta-modern-box .cta-title {
+    color: #222222 !important; /* ডার্ক কালার */
+    font-weight: 800 !important;
+}
+
+.cta-modern-box .cta-subtitle {
+    color: #ff5e14 !important; /* আপনার সিগনেচার অরেঞ্জ */
+}
+
+/* ৪. ফুটারের অদৃশ্য নাম (Ponkaj) এবং অন্যান্য টেক্সট ফিক্স */
+.footer-widget h4, 
+.footer-widget p, 
+.footer-widget li a,
+.footer-logo-text {
+    color: #ffffff !important; /* ফুটার এরিয়াতে টেক্সট সাদা থাকবে */
+}
+
+/* ফুটার লোগোতে আপনার নামের 'Ponkaj' অংশটি অরেঞ্জ করা */
+.footer-widget .ponkaj-highlight {
+    color: #ff5e14 !important;
+}
+/* সেকশনগুলোর মাঝে গ্যাপ বা স্পেস তৈরি করা */
+.section-padding-lg {
+    padding: 120px 0 !important; /* ওপর এবং নিচে পর্যাপ্ত জায়গা */
+    position: relative;
+    display: block;
+    clear: both; /* ফ্লোটিং এলিমেন্ট ফিক্স */
+}
+
+/* সাদা বক্সটি যাতে ফুটারের সাথে জোড়া না লাগে */
+.footer-cta-section {
+    margin-bottom: 50px !important; 
+    border: none;
+}
+
+/* সাদা কার্ডের স্টাইল */
+.cta-modern-box {
+    background: #ffffff !important;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.3); /* প্রিমিয়াম শ্যাডো */
+    padding: 60px !important;
+}
+
+/* ফুটার সেকশনটি যেন পরিষ্কারভাবে আলাদা থাকে */
+footer {
+    border-top: 1px solid rgba(255,255,255,0.05);
+    margin-top: 0 !important;
+}
+
+/* ফুটারের টেক্সট লোগো বা নামের স্টাইল */
+.footer-widget h3, 
+.footer-logo-text {
+    color: #ffffff !important; /* পুরো নামটিকে আগে সাদা করে নেওয়া */
+}
+
+/* নামের নির্দিষ্ট অংশ (যেমন: Adhikary) অরেঞ্জ রাখা */
+.footer-logo-text span, 
+.ponkaj-highlight {
+    color: #ff5e14 !important; /* সিগনেচার অরেঞ্জ কালার */
+}
+
+.footer-cta-section {
+    margin-bottom: 20px !important; /* ফুটার থেকে দূরত্ব বজায় রাখতে */
+}
+
+footer {
+    padding-top: 60px !important;
+}
+
+/* পোর্টফোলিও কার্ডের মূল ডিজাইন */
+.portfolio-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 30px; /* সেকশনের মাঝে গ্যাপ */
+    transition: all 0.3s ease;
+}
+
+/* ইমেজ রেসপন্সিভ এবং ফিট রাখা */
+.portfolio-img-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* ওভারলে যা সবসময় দেখা যাবে */
+.portfolio-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* নিচ থেকে উপরের দিকে একটি ডার্ক গ্রেডিয়েন্ট যাতে নাম ফুটে ওঠে */
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    opacity: 1 !important; /* সবসময় দৃশ্যমান */
+    visibility: visible !important; /* সবসময় দৃশ্যমান */
+    transition: background 0.3s ease;
+}
+
+/* টেক্সট কালার হোয়াইট */
+.project-info h3, 
+.project-info p {
+    color: #ffffff !important;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5); /* আরও ক্লিয়ার দেখার জন্য */
+}
+
+.project-info h3 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* হোভার করলে হালকা পরিবর্তন (ঐচ্ছিক) */
+.portfolio-card:hover img {
+    transform: scale(1.05); /* ছবি সামান্য বড় হবে */
+}
+
+.portfolio-card:hover .portfolio-overlay {
+    background: linear-gradient(transparent, rgba(255, 94, 20, 0.7)); /* হোভার করলে অরেঞ্জ ভাব আসবে */
+}
+.portfolio-gallery {
+    margin-bottom: 10px !important;
+}
+
+/* মেইন সেকশন ডিজাইন */
+.modern-page-title {
+    padding: 120px 0;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* ব্যাকগ্রাউন্ড ওভারলে - এটি ছবিকে হালকা ডার্ক করবে যাতে লেখা ফুটে ওঠে */
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 100%);
+    z-index: 1;
+}
+
+/* টাইটেল স্টাইল */
+.modern-page-title h1 {
+    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+}
+
+.text-orange {
+    color: #ff5e14 !important; /* আপনার ব্র্যান্ড অরেঞ্জ কালার */
+}
+
+.letter-spacing-2 {
+    letter-spacing: 3px;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* ব্রেডক্রাম্ব বা নেভিগেশন ডিজাইন */
+.breadcrumb-custom {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); /* গ্লাস ইফেক্ট */
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.breadcrumb-custom a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.breadcrumb-custom a:hover {
+    color: #ff5e14;
+}
+
+.breadcrumb-custom span {
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0 10px;
+}
+
+.breadcrumb-custom .active {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* মোবাইল রেসপন্সিভ */
+@media (max-width: 768px) {
+    .modern-page-title {
+        padding: 80px 0;
+        min-height: 300px;
+    }
+    .modern-page-title h1 {
+        font-size: 32px;
+    }
+}
+
+/* সেকশন ও কার্ডের বেসিক স্টাইল */
+.bg-light-gray { background-color: #f8f9fa; }
+
+.modern-blog-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s ease;
+    background: #fff;
+}
+
+.modern-blog-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* ইমেজ ও ডেট ওভারলে */
+.blog-thumb-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 280px;
+}
+
+.blog-thumb-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.modern-blog-card:hover .blog-thumb-wrapper img {
+    transform: scale(1.1);
+}
+
+.blog-date-overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #ff5e14; /* আপনার অরেঞ্জ কালার */
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* টেক্সট ও কন্টেন্ট */
+.blog-title a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.blog-title a:hover {
+    color: #ff5e14;
+}
+
+.badge-custom {
+    background: rgba(255, 94, 20, 0.1);
+    color: #ff5e14;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* লার্ন মোর বাটন */
+.btn-modern-link {
+    color: #222;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-modern-link:hover {
+    color: #ff5e14;
+    padding-left: 5px;
+}
+
+/* পেজিনেশন স্টাইল */
+.modern-pagination .page-numbers {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    display: inline-block;
+    background: #fff;
+    color: #222;
+    margin: 0 3px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.modern-pagination .page-numbers.current,
+.modern-pagination .page-numbers:hover {
+    background: #ff5e14;
+    color: #fff;
+}
+
+/* পেজিনেশন কন্টেইনার */
+.modern-pagination {
+    display: inline-block;
+    margin-top: 30px;
+}
+
+.modern-pagination .nav-links {
+    display: flex;
+    gap: 10px; /* বাটনগুলোর মাঝের দূরত্ব */
+    justify-content: center;
+    align-items: center;
+}
+
+/* কমন বাটন স্টাইল */
+.modern-pagination .page-numbers {
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    color: #222;
+    border-radius: 50%; /* গোল করার জন্য */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08); /* হালকা শ্যাডো */
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+/* বর্তমান পেজ (Active) স্টাইল */
+.modern-pagination .page-numbers.current {
+    background: #ff5e14; /* আপনার অরেঞ্জ কালার */
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(255, 94, 20, 0.3);
+}
+
+/* হোভার ইফেক্ট */
+.modern-pagination .page-numbers:hover:not(.current) {
+    background: #f1f1f1;
+    color: #ff5e14;
+    transform: translateY(-3px);
+}
+
+/* আইকন স্টাইল (Prev/Next) */
+.modern-pagination .page-numbers i {
+    font-size: 14px;
+}
+
+.modern-page-title h1 {
+    color: #ffffff !important; /* জোরপূর্বক সাদা কালার দেওয়া */
+    text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.6); /* শ্যাডো দিলে লেখা আরও ফুটে উঠবে */
+    position: relative;
+    z-index: 5;
+}
+
+.modern-page-title .text-orange {
+    color: #ff5e14 !important;
+}
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* ০.৬ মানে ৬০% কালো পর্দা */
+    z-index: 1;
+}
+
+.modern-page-title .container {
+    position: relative;
+    z-index: 2; /* টেক্সট যেন পর্দার ওপরে থাকে */
+}
+
+.blog-content {
+    line-height: 1.8;
+    color: #333;
+    font-size: 18px;
+    text-align: justify;
+}
+
+.blog-content h3 {
+    color: #ff5e14; /* আপনার সিগনেচার অরেঞ্জ কালার */
+    margin-top: 30px;
+    border-left: 5px solid #ff5e14;
+    padding-left: 15px;
+}
+
+.blog-content blockquote {
+    background: #f9f9f9;
+    padding: 20px;
+    font-style: italic;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+/* ব্লগ কার্ডের মূল কন্টেইনার */
+.modern-blog-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    border: none;
+}
+
+.modern-blog-card:hover {
+    transform: translateY(-10px);
+}
+
+/* ইমেজ এবং তারিখের পজিশন ঠিক করা */
+.blog-thumb-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.blog-thumb-wrapper img {
+    width: 100%;
+    height: 250px; /* একটি ফিক্সড হাইট দিলে সব কার্ড সমান দেখাবে */
+    object-fit: cover; /* ইমেজ যেন টেনে লম্বা না হয়ে যায় */
+}
+
+.blog-date-overlay {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff5e14; /* আপনার সেই অরেঞ্জ কালার */
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 10;
+}
+
+/* কন্টেন্ট বডি ঠিক করা */
+.blog-content-body {
+    padding: 30px !important;
+}
+
+.blog-title a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.4;
+    transition: 0.3s;
+}
+
+.blog-title a:hover {
+    color: #ff5e14;
+}
+
+.blog-excerpt {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* বিস্তারিত বাটন */
+.btn-modern-link {
+    color: #222;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.btn-modern-link:hover {
+    color: #ff5e14;
+    text-decoration: none;
+}
+
+.btn-modern-link i {
+    margin-left: 8px;
+}
+
+.blog-wrap {
+    min-height: 80vh; /* স্ক্রিনের ৮০% উচ্চতা সবসময় ধরে রাখবে */
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* কলামগুলো যেন সবসময় সমান উচ্চতার হয় */
+.modern-blog-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* পেজিনেশন নম্বরগুলো পাশাপাশি করার জন্য */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* নম্বরগুলোর মাঝখানের দূরত্ব */
+    list-style: none;
+    padding: 0;
+}
+
+.nav-links a, .nav-links span {
+    display: inline-flex;
+    width: 45px;
+    height: 45px;
+    background: #fff;
+    color: #333;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* একটিভ পেজ বা অরেঞ্জ কালার নম্বর */
+.nav-links .current {
+    background: #ff5e14 !important; /* আপনার অরেঞ্জ কালার */
+    color: #fff !important;
+}
+
+.nav-links a:hover {
+    background: #ff5e14;
+    color: #fff;
+}
+
+/* আপনার কার্ডের ক্লাসে এটি ব্যবহার করুন */
+.process-card-class {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+/* আপনার এই স্পেসিফিক হেডিং ক্লাসের জন্য */
+.cta-banner-heading {
+    font-family: 'Hind Siliguri', sans-serif;
+    line-height: 1.4; /* বাংলা টেক্সট একটার ওপর আরেকটা চেপে যাওয়া রোধ করবে */
+    font-weight: 700;
+}
+
+/* কন্টাক্ট লিংক হোভার ইফেক্ট */
+.address-block a:hover {
+    color: #ff5e14 !important;
+    padding-left: 5px;
+}
+
+/* সোশ্যাল আইকন স্টাইলিং */
+.social-link-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: #f8f9fa;
+    color: #333;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* সোশ্যাল আইকন হোভার অ্যানিমেশন */
+.social-link-item:hover {
+    background: #ff5e14;
+    color: #fff !important;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 94, 20, 0.3);
+}
+
+/* সোশ্যাল আইকনগুলোর মেইন কন্টেইনারকে সেন্টার করার জন্য */
+.social-icons.list-inline {
+    display: flex !important;
+    justify-content: center !important; /* এটি আইকনগুলোকে মাঝখানে নিয়ে আসবে */
+    align-items: center !important;
+    padding-left: 0 !important; /* ডিফল্ট প্যাডিং সরানোর জন্য */
+}
+/* শুধু বৃত্তের ভেতরের আইকনগুলোকে একদম মাঝখানে আনার জন্য */
+.social-link-item {
+    display: inline-flex !important;
+    align-items: center !important;     /* ভার্টিকালি (ওপর-নিচে) সেন্টার করবে */
+    justify-content: center !important;  /* হরাইজন্টালি (ডান-বাম) সেন্টার করবে */
+    width: 40px !important;
+    height: 40px !important;
+    background: #f8f9fa;
+    color: #333;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    
+    /* ব্যাকগ্রাউন্ডে কোনো টেক্সট-অ্যালাইন বা লাইন-হাইট থাকলে তা বাতিল করার জন্য */
+    text-align: center !important;
+    line-height: 1 !important; 
+    padding: 0 !important;
+}
+
+/* আইকনের নিজস্ব কোনো মার্জিন থাকলে তা শূন্য করার জন্য */
+.social-link-item i {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 16px; /* আইকনের সাইজ ঠিক রাখার জন্য */
+}
+
+.google-map {
+    width: 100%;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+}
+
+.google-map iframe {
+    width: 100% !important;
+    height: 100% !important;
+    border: none;
+}
